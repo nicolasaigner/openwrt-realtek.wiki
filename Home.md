@@ -1,0 +1,3 @@
+Este guia demonstra **passo a passo** como compilar e instalar o *fork* `openwrt-realtek` (chipset RTL8197F) no roteador **Intelbras Action RG1200** utilizando **Windows 11 + WSL2 (Ubuntu 22.04)**. Todo o processo é realizado sem abrir o equipamento, através do modo‑recuperação TFTP do bootloader Realtek.
+
+> ⚠️ **Risco de brick:** a operação substitui totalmente o firmware original. Faça backup integral antes de prosseguir. Siga cada etapa rigorosamente.
